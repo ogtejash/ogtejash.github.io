@@ -125,6 +125,32 @@ li { margin-bottom: 2px; }
 
 .muted { color: #555; }
 
+/* ---------- screenshots used as proof (on sponsor.html) ---------- */
+/* two side by side, straight across, never stacked */
+.proof-row {
+  display: flex;
+  gap: 14px;
+  margin: 0 0 14px;
+}
+
+.proof-item {
+  flex: 1 1 50%;
+  min-width: 0;
+  margin: 0;
+}
+
+.proof-item img {
+  display: block;
+  width: 100%;
+  border: 1px solid #ddd;
+}
+
+.proof-item figcaption {
+  color: #555;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
 /* ---------- posts list (on blog.html) ---------- */
 .post { margin-bottom: 16px; }
 
