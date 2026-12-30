@@ -16,13 +16,11 @@
     <p class="post-meta">30 dec 2026</p>
 
     <article>
-      <p><strong>⚠️ Note: The TL;DR below is originally written for this specific topic—not a template. Each summary is tailored to the unique insights of this article.</strong></p>
-
       <p><strong>TL;DR: Systems programming is the rare skill that gets more valuable in 2027, not less. AI runs on it. AI breaks software faster than we can fix it. And almost nobody is learning it because everyone's busy vibe coding. But here's my real take: don't learn it for a job. Learn it because it rewires how you think, builds the fast custom tools YOU use every day, and only rewards people who genuinely love programming. Pick one domain. Work through 5 build phases. Ship something real. I break down everything in the AI and dev space in depth in my newsletter, <a href="https://tinyurl.com/gratusai">Gratus</a>, and on <a href="https://youtube.com/@thriftytj">my YouTube channel</a>.</strong></p>
 
       <p>Everyone I know is racing to learn AI engineering. A fresh model drops and everyone switches. Another harness appears and everyone migrates. Some prompt trick goes viral and everyone memorizes it. Repeat every week.</p>
 
-      <p>Meanwhile the actual infrastructure underneath all of it—kernels, databases, browsers, the engines that run the models—is written by a shrinking group of people with skills that haven't changed in decades.</p>
+      <p>Meanwhile the actual infrastructure underneath all of it (kernels, databases, browsers, the engines that run the models) is written by a shrinking group of people with skills that haven't changed in decades.</p>
 
       <p>I spent weeks digging through job data, roadmaps and transcripts to figure out how to start systems programming in 2027. This is the synthesis: the why. The exact learning ladder. The tools. The mistakes that stall most beginners. Sources linked at the end.</p>
 
@@ -90,7 +88,7 @@
 
       <h2>05 / the fundamentals ladder (build, don't read)</h2>
 
-      <p>The core skills are memory, operating systems, concurrency and networking. The best roadmap I found turns them into five build phases with <strong>pass gates</strong>—you only move on when your program provably passes a check. Gates stop you from fooling yourself.</p>
+      <p>The core skills are memory, operating systems, concurrency and networking. The best roadmap I found turns them into five build phases with <strong>pass gates</strong>. You only move on when your program provably passes a check. Gates stop you from fooling yourself.</p>
 
       <p>Run everything in real Linux (native, WSL2 or a VM), because the diagnostic tools only exist there.</p>
 
@@ -104,11 +102,11 @@
 
         <li><strong>Phase 4 (sockets, 4-6 weeks):</strong> a TCP key-value server from raw sockets. Gate: survives 50 simultaneous clients, including one that sends a byte at a time and one that disconnects mid-request.</li>
 
-        <li><strong>Phase 5 (capstone, 8-12 weeks):</strong> one deep project—a memory allocator, a crash-safe key-value store, or MIT's xv6 kernel labs.</li>
+        <li><strong>Phase 5 (capstone, 8-12 weeks):</strong> one deep project. A memory allocator, a crash-safe key-value store, or MIT's xv6 kernel labs.</li>
 
       </ul>
 
-      <p>At 8-10 hours a week, phases 1-4 take four to six months. For theory, watch the <a href="https://www.youtube.com/@CoreDumpped">Core Dumped YouTube channel</a> and read <em>Operating Systems: Three Easy Pieces</em> (free online)—but only after a lab raises the question, not before.</p>
+      <p>At 8-10 hours a week, phases 1-4 take four to six months. For theory, watch the <a href="https://www.youtube.com/@CoreDumpped">Core Dumped YouTube channel</a> and read <em>Operating Systems: Three Easy Pieces</em> (free online). But only after a lab raises the question, not before.</p>
 
       <p>Languages: learn enough C to read existing systems code (all those man pages are written in C), and Rust for new code. The Linux kernel officially kept Rust in December 2025, ending the "experiment."</p>
 
@@ -122,7 +120,7 @@
 
         <li><code>gdb</code>: step through crashes instead of guessing</li>
 
-        <li>AddressSanitizer / ThreadSanitizer — catch memory and race bugs at compile time</li>
+        <li>AddressSanitizer / ThreadSanitizer: catch memory and race bugs at compile time</li>
 
         <li><code>valgrind</code>: find leaks and uninitialized reads</li>
 
@@ -192,9 +190,9 @@
 
       <ul>
 
-        <li><a href="https://www.youtube.com/watch?v=DY9GfcfZ1Vs">How to become a systems programmer in 2027 (and get hired) — LetsGetRusty</a> (hiring stats, domain advice, routes in)</li>
+        <li><a href="https://www.youtube.com/watch?v=DY9GfcfZ1Vs">How to become a systems programmer in 2027 (and get hired), LetsGetRusty</a> (hiring stats, domain advice, routes in)</li>
 
-        <li><a href="https://www.devpebble.com/blog/how-to-learn-systems-programming/">How to Learn Systems Programming: A Roadmap — DevPebble</a> (phases, pass gates, tools, timelines)</li>
+        <li><a href="https://www.devpebble.com/blog/how-to-learn-systems-programming/">How to Learn Systems Programming: A Roadmap, DevPebble</a> (phases, pass gates, tools, timelines)</li>
 
         <li><a href="https://www.youtube.com/@CoreDumpped">Core Dumped</a> (fundamentals: memory, OS, concurrency)</li>
 
