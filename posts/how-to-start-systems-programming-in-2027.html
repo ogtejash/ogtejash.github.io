@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>how to start systems programming in 2027 | cloudside</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="post-page">
+
+    <p><a href="../blog.html">&larr; all posts</a></p>
+
+    <h1>how to start systems programming in 2027</h1>
+    <p class="post-meta">30 dec 2026</p>
+
+    <article>
+      <p><strong>⚠️ Note: The TL;DR below is originally written for this specific topic—not a template. Each summary is tailored to the unique insights of this article.</strong></p>
+
+      <p><strong>TL;DR: Systems programming is the rare skill that gets more valuable in 2027, not less. AI runs on it. AI breaks software faster than we can fix it. And almost nobody is learning it because everyone's busy vibe coding. But here's my real take: don't learn it for a job. Learn it because it rewires how you think, builds the fast custom tools YOU use every day, and only rewards people who genuinely love programming. Pick one domain. Work through 5 build phases. Ship something real. I break down everything in the AI and dev space in depth in my newsletter, <a href="https://tinyurl.com/gratusai">Gratus</a>, and on <a href="https://youtube.com/@thriftytj">my YouTube channel</a>.</strong></p>
+
+      <p>Everyone I know is racing to learn AI engineering. A fresh model drops and everyone switches. Another harness appears and everyone migrates. Some prompt trick goes viral and everyone memorizes it. Repeat every week.</p>
+
+      <p>Meanwhile the actual infrastructure underneath all of it—kernels, databases, browsers, the engines that run the models—is written by a shrinking group of people with skills that haven't changed in decades.</p>
+
+      <p>I spent weeks digging through job data, roadmaps and transcripts to figure out how to start systems programming in 2027. This is the synthesis: the why. The exact learning ladder. The tools. The mistakes that stall most beginners. Sources linked at the end.</p>
+
+      <p>But before the roadmap, let me give you my actual point of view, because it's different from what most guides push.</p>
+
+      <h2>01 / don't learn systems programming for a job</h2>
+
+      <p>Every "learn systems programming" guide leads with salaries. OpenAI's kernel performance engineer role pays $266k-$445k. Fine. But if money is your only reason, you'll quit at phase 2 when your file copier corrupts a test file and nothing on Stack Overflow helps.</p>
+
+      <p>My point of view is simpler: <strong>learn systems programming to build the tools you personally use, every day.</strong></p>
+
+      <p>Think about the software you touch daily. The launcher opens half a second late. The clipboard manager forgets everything after a reboot. The file sync tool eats your battery. The one script you run twenty times a day is almost-but-not-quite what you need. And the only way to fix that permanently is to build your own version. That means memory management, system calls, and concurrency. That's systems programming.</p>
+
+      <p>An app developer can build you a to-do list. A systems programmer can build a clipboard manager that searches 100,000 past entries in 2 milliseconds, uses 10 MB of RAM, and behaves exactly how their brain works. Nobody else can build that for you. That's the real reason to learn this.</p>
+
+      <p>And there's a second benefit nobody talks about: <strong>what it does to your brain.</strong> Application development trains you to work inside abstractions. Systems programming forces you to reason from first principles. Why did the pointer move? Who owns this memory? Why does that loop run 40% slower than the identical one above it? You stop guessing and start proving. Every bug becomes a logic puzzle with a definite answer hiding somewhere in the machine. Do that for six months and your problem-solving sharpens everywhere else too. The thinking transfers. Debugging a kernel panic makes your React state bug feel trivial.</p>
+
+      <p>One honest caveat though. This path only works if you actually love programming. Not the job title. Not the salary. The act itself, the feeling when a stubborn bug finally dies at 1am. Systems programming is slow, painful, deeply unglamorous work. If you code only because it pays, every phase will feel like punishment. If you code because you can't stop, every phase feels like a playground. That's the filter. It's also why the people who make it are so hard to compete with.</p>
+
+      <p>The job opportunities are a side effect. A strong one, more on the numbers below, but a side effect.</p>
+
+      <h2>02 / why 2027 specifically (the numbers nobody's looking at)</h2>
+
+      <p>Even if you're learning this for fun and self-sufficiency, it helps to know the wind is at your back:</p>
+
+      <ul>
+
+        <li><strong>AI runs on systems code.</strong> Companies are projected to spend over a trillion dollars on data centers and AI infrastructure in 2027. None of that runs itself. At NVIDIA, nearly half of open roles are systems programming roles. CoreWeave: 41%. xAI: 31%. OpenAI: one in five tech roles.</li>
+
+        <li><strong>AI finds exploits faster than we fix them.</strong> Anthropic's models recently found thousands of critical bugs, including one in OpenBSD that hid for 27 years. When machines attack software at machine speed, robust low-level engineering stops being optional.</li>
+
+        <li><strong>Hacker News "who's hiring" data</strong> shows systems roles grew from ~12.5% of listings in 2016 to almost 18% in 2026. Rust mentions climbing, C++ mentions falling.</li>
+
+      </ul>
+
+      <p>So the market wants this skill. But the market isn't the reason. The reason is that it's the only way to own your tools.</p>
+
+      <h2>03 / start where you are, then pick ONE domain</h2>
+
+      <p>You don't start from zero. If you've shipped any application code, you already know how to design systems, debug, and read docs. The gap is that you've never had to understand the abstractions underneath. What does <code>malloc</code> actually do? What is the kernel doing when you call <code>write()</code>? Why does one slow query eat a whole core?</p>
+
+      <p>Then pick a single domain:</p>
+
+      <ul>
+
+        <li>AI infrastructure (GPU tooling, kernel performance)</li>
+
+        <li>databases and storage</li>
+
+        <li>networking and cloud software (proxies, load balancers, edge)</li>
+
+        <li>kernels and embedded (Linux, firmware, robotics)</li>
+
+        <li>developer tooling ← <strong>if my "build your own tools" argument convinced you, start here</strong></li>
+
+      </ul>
+
+      <p>Pick based on your adjacent experience and your genuine interest. A backend background maps naturally to databases and infra. A DevOps background maps to networking. Match your starting point and you cut months off the journey.</p>
+
+      <h2>04 / let job listings write your syllabus</h2>
+
+      <p>An analysis of 451 systems programming postings found the same requirements over and over. Performance and latency. Production ownership. Distributed systems. Profiling and observability. Then the languages: Rust, C++, Linux internals, memory/OS knowledge.</p>
+
+      <p>That list IS your curriculum. Open ten real postings for your domain. Extract the repeated keywords. Rank them by frequency and learn the top five first. A Cloudflare networking role wants protocols + systems-level Rust + performance tuning. An OpenAI kernel role wants low-level debugging + GPU optimization + observability. Build your checklist from the job you want, not a generic one.</p>
+
+      <h2>05 / the fundamentals ladder (build, don't read)</h2>
+
+      <p>The core skills are memory, operating systems, concurrency and networking. The best roadmap I found turns them into five build phases with <strong>pass gates</strong>—you only move on when your program provably passes a check. Gates stop you from fooling yourself.</p>
+
+      <p>Run everything in real Linux (native, WSL2 or a VM), because the diagnostic tools only exist there.</p>
+
+      <ul>
+
+        <li><strong>Phase 1 (memory + builds, 4-6 weeks):</strong> hex viewer, growable buffer, a Makefile you write by hand. Gate: zero warnings with strict flags, clean Valgrind run.</li>
+
+        <li><strong>Phase 2 (files, processes, signals, 5-7 weeks):</strong> file copier, then a small shell with pipes using raw fork/exec/wait calls. Gate: no leaked file descriptors, no zombie processes.</li>
+
+        <li><strong>Phase 3 (concurrency, 4-5 weeks):</strong> build a data race on purpose, catch it with ThreadSanitizer, then a bounded producer-consumer queue. Gate: 10,000 jobs processed exactly once, 100 runs, zero races.</li>
+
+        <li><strong>Phase 4 (sockets, 4-6 weeks):</strong> a TCP key-value server from raw sockets. Gate: survives 50 simultaneous clients, including one that sends a byte at a time and one that disconnects mid-request.</li>
+
+        <li><strong>Phase 5 (capstone, 8-12 weeks):</strong> one deep project—a memory allocator, a crash-safe key-value store, or MIT's xv6 kernel labs.</li>
+
+      </ul>
+
+      <p>At 8-10 hours a week, phases 1-4 take four to six months. For theory, watch the <a href="https://www.youtube.com/@CoreDumpped">Core Dumped YouTube channel</a> and read <em>Operating Systems: Three Easy Pieces</em> (free online)—but only after a lab raises the question, not before.</p>
+
+      <p>Languages: learn enough C to read existing systems code (all those man pages are written in C), and Rust for new code. The Linux kernel officially kept Rust in December 2025, ending the "experiment."</p>
+
+      <h2>06 / the weekly debugging habit</h2>
+
+      <p>Tools separate people who read about systems from people who write them:</p>
+
+      <ul>
+
+        <li><code>strace</code>: see every system call your program makes</li>
+
+        <li><code>gdb</code>: step through crashes instead of guessing</li>
+
+        <li>AddressSanitizer / ThreadSanitizer — catch memory and race bugs at compile time</li>
+
+        <li><code>valgrind</code>: find leaks and uninitialized reads</li>
+
+        <li><code>perf</code>: profile before you optimize anything</li>
+
+      </ul>
+
+      <p>The drill that changed how I think: break your own code on purpose. Inject a fake <code>EINTR</code> failure into your file copier with strace fault injection and watch a naive loop silently corrupt a 20,000-byte file at 4,096 bytes. You'll never ship an unchecked read loop again.</p>
+
+      <h2>07 / build YOUR tool, then ship it</h2>
+
+      <p>Here's where my "build for yourself" philosophy and the career advice converge.</p>
+
+      <p>After the five phases, don't build ten toy projects. Build <strong>one tool you actually use</strong>, polish it, and release it (you can get ideas from <a href="https://github.com/codecrafters-io/build-your-own-x">this repo</a>). Maybe it's the launcher you always wished existed. Maybe it's the backup tool you finally trust. Because it solves a real problem you have, it will have real design decisions, real failure modes, and real opinions baked in. That's exactly what makes a portfolio project convincing.</p>
+
+      <p>Then get senior engineers to review it. The architecture and trade-offs, not just the code. I build in public for exactly this reason: I post progress <a href="https://tinyurl.com/ohtejash">on X</a>, and the <a href="https://tinyurl.com/clanofthrifty">Clan of Thrifty Discord</a> is where I get feedback from people smarter than me. Learning in a community beats learning alone, every time.</p>
+
+      <h2>08 / the three ways in (if you do want the job)</h2>
+
+      <ul>
+
+        <li><strong>Move internally.</strong> Demonstrate competency, transfer to a systems-adjacent team. Lowest friction.</li>
+
+        <li><strong>Move adjacent.</strong> DevOps to cloud engineering, backend to infrastructure. Your experience carries over.</li>
+
+        <li><strong>Apply with proof.</strong> Cross-domain jumps need a portfolio that screams competence: benchmarks, failure tests, READMEs that explain trade-offs. Possible, just slower.</li>
+
+      </ul>
+
+      <h2>09 / mistakes that stall everyone</h2>
+
+      <ul>
+
+        <li>Starting with a kernel or compiler. Build user-space tools first.</li>
+
+        <li>Silencing compiler warnings instead of fixing them.</li>
+
+        <li>Reading three chapters before writing any code.</li>
+
+        <li>Testing only the happy path. Try the missing file, the failed allocation, the half-sent request.</li>
+
+        <li>Fighting macOS or Windows instead of moving the lab into Linux.</li>
+
+      </ul>
+
+      <h2>10 / your first 5 days</h2>
+
+      <ul>
+
+        <li><strong>Day 1:</strong> install Linux (WSL2 if you're on Windows), gcc, gdb, strace, valgrind.</li>
+
+        <li><strong>Day 2:</strong> compile a small C program with <code>-Wall -Wextra -Werror -fsanitize=address</code> and crash it on purpose to see the sanitizer report.</li>
+
+        <li><strong>Day 3:</strong> run it under strace and valgrind. Watch what the machine actually does.</li>
+
+        <li><strong>Day 4:</strong> list three tools you use daily that are slow or almost-right. That's your capstone shortlist.</li>
+
+        <li><strong>Day 5:</strong> start the hex viewer. Strict flags from the first commit.</li>
+
+      </ul>
+
+      <p>Four to six months from now, you're the person who owns their tools and understands what the entire AI wave runs on, while everyone else argues about which prompt framework to use. And if you want more, subscribe to <a href="https://youtube.com/@thriftytj">my YouTube channel</a> :)</p>
+
+      <p>If this resonated, the full breakdown on multiple topics lives in <a href="https://tinyurl.com/gratusai">my newsletter, Gratus</a>. And if this post helped, share it with one developer who's tired of chasing shiny objects.</p>
+
+      <h2>sources</h2>
+
+      <ul>
+
+        <li><a href="https://www.youtube.com/watch?v=DY9GfcfZ1Vs">How to become a systems programmer in 2027 (and get hired) — LetsGetRusty</a> (hiring stats, domain advice, routes in)</li>
+
+        <li><a href="https://www.devpebble.com/blog/how-to-learn-systems-programming/">How to Learn Systems Programming: A Roadmap — DevPebble</a> (phases, pass gates, tools, timelines)</li>
+
+        <li><a href="https://www.youtube.com/@CoreDumpped">Core Dumped</a> (fundamentals: memory, OS, concurrency)</li>
+
+      </ul>
+    </article>
+
+    <footer class="footer">
+      <hr>
+      <p>Written by Tejash Raj. <a href="../blog.html">More posts</a>.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
